@@ -16,9 +16,11 @@ The software is released as perl source code, and is  
 To download it, just run
 ```
 git clone https://github.com/salzberg-lab/dive.git
+cd dive/src
+make
 ```
 
-A directory named `dive` will be created which contains the software. Please consult the README.txt file in that directory for further information.
+A directory named `dive` will be created which contains the code and `DivE` executable. Please consult the README.txt file in that directory for further information.
 
 ## Contact Information
 
