@@ -13,14 +13,12 @@ related species. DivE predictions on the ENCODE regions of 14 primates can be do
 The software is released as perl source code, and is  
 <a href="https://opensource.org/">OSI Certified Open Source Software<img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/Osi_standard_logo.png" alt="OSI Approved" width="60"></a>
 
-To download it, just [click here](ftp://ftp.ccb.jhu.edu/pub/software/dive/DivE.tgz)
-
-After downloading, uncompress the distribution file by typing:
+To download it, just run
 ```
-tar -xzvf DivE.tgz
+git clone https://github.com/salzberg-lab/dive.git
 ```
 
-A directory named `DivE` will be created which contains the software. Please consult the README.txt file in that directory for further information.
+A directory named `dive` will be created which contains the software. Please consult the README.txt file in that directory for further information.
 
 ## Contact Information
 
